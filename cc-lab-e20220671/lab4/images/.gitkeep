@@ -1,0 +1,14 @@
+# Placeholder to track images folder in git
+# Place screenshots (01 to 11) in this directory:
+# - 01-vpc.png
+# - 02-internet-gateway.png
+# - 03-public-subnet.png
+# - 04-public-route-table.png
+# - 05-ec2-public.png
+# - 06-test-public.png
+# - 07-private-subnet.png
+# - 08-nat-gateway.png
+# - 09-private-route-table.png
+# - 10-ec2-private.png
+# - 11-test-private.png
+
