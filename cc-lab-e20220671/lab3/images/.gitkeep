@@ -1,0 +1,11 @@
+# Placeholder to track images folder in git
+# Place screenshots (01 to 09) in this directory:
+# - 01-s3-bucket-list.png
+# - 02-s3-objects.png
+# - 03-s3-website.png
+# - 04-ebs-volumes.png
+# - 05-ebs-lsblk.png
+# - 06-ebs-second-instance.png
+# - 07-efs-file-system.png
+# - 08-efs-write.png
+# - 09-efs-read.png
