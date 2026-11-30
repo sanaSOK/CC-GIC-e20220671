@@ -1,0 +1,12 @@
+# Placeholder to track images folder in git
+# Place screenshots (01 to 10) in this directory:
+# - 01-security-group.png
+# - 02-ec2-running.png
+# - 03-s3-bucket.png
+# - 04-rds-sql.png
+# - 05-aurora-cluster.png
+# - 06-dynamodb-table.png
+# - 07-app-start.png
+# - 08-app-browser.png
+# - 09-final-infrastructure.png
+# - 10-signup-post.png
