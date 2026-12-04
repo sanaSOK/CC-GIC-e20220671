@@ -3,7 +3,7 @@
 - **Student name:** SOK Sana
 - **Student ID:** e20220671
 - **Learner Lab user name:** `voclabs/user5623400=Sana_2`
-- **Blocked public IP:** `<YOUR_PUBLIC_IP>/32`
+- **Blocked public IP:** `175.100.15.145/32`
 - **Date completed:** 2026-12-04
 
 ## 1. Custom VPC
@@ -24,7 +24,7 @@
 
 ## 5. README Question
 **Why no Security Group could do it (1–3 sentences):**
-Security Groups only support **ALLOW** rules and cannot express explicit **DENY** rules. Because they lack ordered DENY rules, a Security Group cannot block a single `/32` IP address while leaving the rest of `0.0.0.0/0` open—whereas a Network ACL supports numbered, ordered **ALLOW** and **DENY** rules, allowing a lower-numbered `DENY` rule for `<YOUR_IP>/32` to be evaluated before the `ALLOW` rule for `0.0.0.0/0`.
+Security Groups only support **ALLOW** rules and cannot express explicit **DENY** rules. Because they lack ordered DENY rules, a Security Group cannot block a single `/32` IP address (`175.100.15.145/32`) while leaving `0.0.0.0/0` open—whereas a Network ACL supports numbered, ordered **ALLOW** and **DENY** rules, allowing a lower-numbered `DENY` rule for `175.100.15.145/32` to be evaluated before the `ALLOW` rule for `0.0.0.0/0`.
 
 ## Clean-Up Confirmation
 - [ ] `fw-web`, `fw-app`, `fw-web-sg`, `fw-app-sg`, `fw-igw`, and `fw-vpc` (with both NACLs) deleted.
