@@ -1,0 +1,10 @@
+# Placeholder to track images folder in git
+# Place the 8 required midterm screenshots in this directory:
+# - 01-fw-vpc-subnets.png
+# - 02-fw-web-nacl-rules.png
+# - 03-fw-app-nacl-rules.png
+# - 04-app-8080-blocked.png
+# - 05-web-to-app-and-updates.png
+# - 06-browser-web-tier.png
+# - 07-block-my-ip-rule.png
+# - 08-blocked-vs-cloudshell.png
