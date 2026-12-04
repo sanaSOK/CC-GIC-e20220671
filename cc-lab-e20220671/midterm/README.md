@@ -27,4 +27,4 @@
 Security Groups only support **ALLOW** rules and cannot express explicit **DENY** rules. Because they lack ordered DENY rules, a Security Group cannot block a single `/32` IP address (`175.100.15.145/32`) while leaving `0.0.0.0/0` open—whereas a Network ACL supports numbered, ordered **ALLOW** and **DENY** rules, allowing a lower-numbered `DENY` rule for `175.100.15.145/32` to be evaluated before the `ALLOW` rule for `0.0.0.0/0`.
 
 ## Clean-Up Confirmation
-- [ ] `fw-web`, `fw-app`, `fw-web-sg`, `fw-app-sg`, `fw-igw`, and `fw-vpc` (with both NACLs) deleted.
+- [x] `fw-web`, `fw-app`, `fw-web-sg`, `fw-app-sg`, `fw-igw`, and `fw-vpc` (with both NACLs) deleted.
